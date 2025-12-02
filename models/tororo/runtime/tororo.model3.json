@@ -1,49 +1,49 @@
 {
 	"Version": 3,
 	"FileReferences": {
-		"Moc": "http://www.dugtx.cn:30855/models/tororo/runtime/tororo.moc3",
+		"Moc": "https://cdn.jsdelivr.net/gh/Dugtx/live2d-models@main/models/tororo/runtime/tororo.moc3",
 		"Textures": [
-			"http://www.dugtx.cn:30855/models/tororo/runtime/tororo.2048/texture_00.png"
+			"https://cdn.jsdelivr.net/gh/Dugtx/live2d-models@main/models/tororo/runtime/tororo.2048/texture_00.png"
 		],
-		"Physics": "http://www.dugtx.cn:30855/models/tororo/runtime/tororo.physics3.json",
-		"Pose": "http://www.dugtx.cn:30855/models/tororo/runtime/tororo.pose3.json",
-		"DisplayInfo": "http://www.dugtx.cn:30855/models/tororo/runtime/tororo.cdi3.json",
+		"Physics": "https://cdn.jsdelivr.net/gh/Dugtx/live2d-models@main/models/tororo/runtime/tororo.physics3.json",
+		"Pose": "https://cdn.jsdelivr.net/gh/Dugtx/live2d-models@main/models/tororo/runtime/tororo.pose3.json",
+		"DisplayInfo": "https://cdn.jsdelivr.net/gh/Dugtx/live2d-models@main/models/tororo/runtime/tororo.cdi3.json",
 		"Motions": {
 			"Idle": [
 				{
-					"File": "http://www.dugtx.cn:30855/models/tororo/runtime/motion/00_idle.motion3.json"
+					"File": "https://cdn.jsdelivr.net/gh/Dugtx/live2d-models@main/models/tororo/runtime/motion/00_idle.motion3.json"
 				},
 				{
-					"File": "http://www.dugtx.cn:30855/models/tororo/runtime/motion/04.motion3.json"
+					"File": "https://cdn.jsdelivr.net/gh/Dugtx/live2d-models@main/models/tororo/runtime/motion/04.motion3.json"
 				},
 				{
-					"File": "http://www.dugtx.cn:30855/models/tororo/runtime/motion/08.motion3.json"
+					"File": "https://cdn.jsdelivr.net/gh/Dugtx/live2d-models@main/models/tororo/runtime/motion/08.motion3.json"
 				}
 			],
 			"FlickUp": [
 				{
-					"File": "http://www.dugtx.cn:30855/models/tororo/runtime/motion/01.motion3.json"
+					"File": "https://cdn.jsdelivr.net/gh/Dugtx/live2d-models@main/models/tororo/runtime/motion/01.motion3.json"
 				}
 			],
 			"FlickDown": [
 				{
-					"File": "http://www.dugtx.cn:30855/models/tororo/runtime/motion/02.motion3.json"
+					"File": "https://cdn.jsdelivr.net/gh/Dugtx/live2d-models@main/models/tororo/runtime/motion/02.motion3.json"
 				}
 			],
 			"Tap": [
 				{
-					"File": "http://www.dugtx.cn:30855/models/tororo/runtime/motion/03.motion3.json"
+					"File": "https://cdn.jsdelivr.net/gh/Dugtx/live2d-models@main/models/tororo/runtime/motion/03.motion3.json"
 				},
 				{
-					"File": "http://www.dugtx.cn:30855/models/tororo/runtime/motion/06.motion3.json"
+					"File": "https://cdn.jsdelivr.net/gh/Dugtx/live2d-models@main/models/tororo/runtime/motion/06.motion3.json"
 				},
 				{
-					"File": "http://www.dugtx.cn:30855/models/tororo/runtime/motion/07.motion3.json"
+					"File": "https://cdn.jsdelivr.net/gh/Dugtx/live2d-models@main/models/tororo/runtime/motion/07.motion3.json"
 				}
 			],
 			"Flick": [
 				{
-					"File": "http://www.dugtx.cn:30855/models/tororo/runtime/motion/05.motion3.json"
+					"File": "https://cdn.jsdelivr.net/gh/Dugtx/live2d-models@main/models/tororo/runtime/motion/05.motion3.json"
 				}
 			]
 		}
